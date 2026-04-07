@@ -1,0 +1,11 @@
+.venv/
+
+input/
+output/
+
+# ignore all subdirectories named __pycache__ and their contents
+**/__pycache__/
+# ignore all .pyc files
+**/*.pyc
+
+trial.py
